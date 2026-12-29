@@ -27,6 +27,11 @@
 ;; Same for project.el (a declared dependency of projection).
 (add-to-list 'straight-built-in-pseudo-packages 'project)
 
+;; Casual declares Org as a dependency; the bundled version is sufficient.
+(use-package org
+  :straight (:type built-in)
+  :defer t)
+
 ;; Files, backups, recentf, etc.
 (setq inhibit-startup-screen t
       ring-bell-function 'ignore
